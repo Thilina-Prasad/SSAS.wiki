@@ -1,3 +1,5 @@
+PBI Report <Br>
+<img width="617" alt="image" src="https://github.com/user-attachments/assets/04c1a1f1-e230-4319-b338-1123994c2683"> <Br>
 Deployed Cube <Br>
 <img width="248" alt="image" src="https://github.com/user-attachments/assets/4d191a92-b4c8-4a13-ba09-489ed037eac5"> <Br>
 Cube <Br>
